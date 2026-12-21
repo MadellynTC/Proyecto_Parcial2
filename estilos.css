@@ -848,3 +848,209 @@
   line-height: 1;
   color: #111111;
 }
+
+/* FORMULARIO CORTO: ¿POR QUÉ ELIGES LA ESPE? */
+.caja-encuesta {
+  max-width: 620px;
+  margin: 0 auto;
+  background-color: #f7fbf8;
+  border: 1.5px solid #cde2d5;
+  border-top: 4px solid #006837;
+  border-radius: 12px;
+  padding: 28px 26px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  text-align: left;
+}
+
+.caja-encuesta h3 {
+  margin: 0 0 6px 0;
+  color: #004c28;
+  font-size: 20px;
+  text-align: center;
+}
+
+.caja-encuesta .descripcion-encuesta {
+  text-align: center;
+  font-size: 14px;
+  color: #555555;
+  margin: 0 0 20px 0;
+}
+
+.opcion-radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  border: 1px solid #d5e2da;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #222222;
+}
+
+.opcion-radio:hover {
+  border-color: #006837;
+  background-color: #eef8f2;
+}
+
+.opcion-radio input[type="radio"] {
+  accent-color: #006837;
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.acciones-encuesta {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.lista-certificaciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px 28px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #e2e8e4;
+  border-radius: 12px;
+}
+
+.lista-certificaciones img {
+  height: 44px;
+  width: auto;
+  max-width: 155px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.85;
+  transition: filter 0.2s, opacity 0.2s, transform 0.2s;
+}
+
+.lista-certificaciones img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.06);
+}
+
+.franja-cifras {
+  background-color: #1a1c1b;
+  color: white;
+  padding: 40px 0;
+}
+
+.fila-cifras {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  text-align: center;
+}
+
+.cifra strong {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 38px;
+  line-height: 1.1;
+}
+
+.cifra span {
+  font-size: 14px;
+  color: #d0d0d0;
+}
+
+.pie-pagina {
+  background-color: #005c30;
+  color: #e6f3ec;
+  padding: 45px 0 32px 0;
+  font-size: 14px;
+}
+
+.pie-columnas {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.pie-columnas img {
+  width: 95px;
+  height: auto;
+}
+
+.pie-columnas h4 {
+  color: white;
+  font-size: 14px;
+  margin: 0 0 10px 0;
+}
+
+.pie-columnas ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pie-columnas li {
+  margin-bottom: 6px;
+}
+
+.pie-columnas a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+.pie-inferior {
+  padding-top: 16px;
+  padding-right: 52px;
+  text-align: center;
+  font-size: 12px;
+  color: #cde3d7;
+}
+
+/* BOTÓN DE VOLVER ARRIBA */
+.btn-volver-arriba {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 46px;
+  height: 46px;
+  background-color: #006837;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  z-index: 999;
+}
+
+.btn-volver-arriba:hover {
+  background-color: #004c28;
+  transform: translateY(-2px);
+}
+
+/* AJUSTES BÁSICOS PARA CELULAR */
+@media (max-width: 768px) {
+  .barra-superior-contenido {
+    justify-content: center;
+  }
+
+  .portada {
+    min-height: 500px;
+  }
+
+  .portada-derecha {
+    align-items: flex-start;
+  }
+
+  .pie-inferior {
+    padding-right: 0;
+    padding-bottom: 42px;
+  }
+}
