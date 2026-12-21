@@ -127,7 +127,297 @@
         </nav>
       </div>
     </header>
+    <section id="hero-campus" class="portada">
+      <!-- videos de las 3 sedes -->
+      <video
+        id="video-sangolqui"
+        class="video-fondo activo"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="img/hero-sangolqui.jpg"
+      >
+        <source src="video/Matriz-Banner.mp4" type="video/mp4" />
+      </video>
+
+      <video
+        id="video-latacunga"
+        class="video-fondo video-recorte-inferior"
+        muted
+        loop
+        playsinline
+        poster="img/hero-latacunga.jpg"
+      >
+        <source src="video/Espe-Latacunga-Banner.webm" type="video/webm" />
+      </video>
+
+      <video
+        id="video-santodomingo"
+        class="video-fondo"
+        muted
+        loop
+        playsinline
+        poster="img/hero-santodomingo.jpg"
+      >
+        <source src="video/Santo-domingo.mp4" type="video/mp4" />
+      </video>
+
+      <div class="portada-oscuro"></div>
+
+      <div class="contenedor portada-contenido">
+        <div class="tarjeta-portada">
+          <span id="portada-tipo">MATRIZ</span>
+          <h1 id="portada-titulo">SANGOLQUÍ</h1>
+          <div class="botones-portada">
+            <a
+              id="portada-explorar"
+              href="https://www.espe.edu.ec/"
+              target="_blank"
+              rel="noopener"
+              class="btn-verde"
+            >
+              Explorar matriz <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a
+              id="portada-tour"
+              href="https://tour360.espe.edu.ec/sedes"
+              target="_blank"
+              rel="noopener"
+              class="btn-borde"
+            >
+              <i class="fa-solid fa-vr-cardboard"></i> Tour virtual 360°
+            </a>
+          </div>
+        </div>
+
+        <div class="portada-derecha">
+          <div class="selector-sedes-hero">
+            <button
+              type="button"
+              class="btn-sede-hero activo"
+              data-sede="sangolqui"
+            >
+              Sangolquí
+            </button>
+            <button type="button" class="btn-sede-hero" data-sede="latacunga">
+              Latacunga
+            </button>
+            <button
+              type="button"
+              class="btn-sede-hero"
+              data-sede="santodomingo"
+            >
+              Santo Domingo
+            </button>
+            <button
+              type="button"
+              class="btn-pausa-video"
+              id="btnPausaVideo"
+              title="Pausar o reproducir video"
+            >
+              <i class="fa-solid fa-pause" id="iconoVideo"></i>
+            </button>
+          </div>
+
+          <!-- audio del Himno de la ESPE -->
+          <div class="caja-himno">
+            <button
+              type="button"
+              class="btn-himno"
+              id="btnHimno"
+              title="Reproducir o pausar Himno de la ESPE"
+            >
+              <i class="fa-solid fa-play" id="iconoHimno"></i>
+            </button>
+            <div class="texto-himno">
+              <strong><i class="fa-solid fa-music"></i> Himno de la ESPE</strong>
+              <small id="estadoHimno"
+                >Haz clic para escuchar al ver el campus</small
+              >
+            </div>
+            <audio
+              id="audio-himno"
+              src="audio/himno-espe.mp3"
+              preload="auto"
+              loop
+            ></audio>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="buscador-seccion contenedor">
+      <h2>Universidad de las Fuerzas Armadas <span>ESPE</span></h2>
+      <p class="subtitulo-verde">¿Qué quieres estudiar?</p>
+
+      <form
+        class="formulario-busqueda"
+        onsubmit="
+          window.open('https://admision.espe.edu.ec/', '_blank');
+          return false;
+        "
+      >
+        <select name="nivel">
+          <option value="">Nivel</option>
+          <option>Grado</option>
+          <option>Posgrado</option>
+          <option>Doctorado</option>
+        </select>
+        <select name="tipo">
+          <option value="">Tipo</option>
+          <option>Ingeniería</option>
+          <option>Ciencias de la Salud</option>
+          <option>Administrativas</option>
+          <option>Formación Militar</option>
+        </select>
+        <select name="modalidad">
+          <option value="">Modalidad</option>
+          <option>Presencial</option>
+          <option>En línea</option>
+          <option>Híbrida</option>
+        </select>
+        <select name="campus">
+          <option value="">Campus</option>
+          <option>Sangolquí</option>
+          <option>Latacunga</option>
+          <option>Santo Domingo</option>
+        </select>
+        <button type="submit" class="btn-buscar">
+          <i class="fa-solid fa-magnifying-glass"></i> Buscar
+        </button>
+      </form>
+    </section>
+
+    <!-- accesos rápidos con íconos -->
+    <section id="accesos" class="accesos-rapidos contenedor">
+      <h3 class="titulo-accesos">Accesos Rápidos para Estudiantes</h3>
+      <p style="margin: 0; color: #555; font-size: 14px">
+        Entra directo a los servicios que más usamos cada semestre.
+      </p>
+
+      <div class="contenedor-tarjetas">
+        <div class="tarjeta">
+          <div class="icono-tarjeta">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3>Mi ESPE</h3>
+          <p>Consulta tus notas, horarios, matrícula y datos académicos.</p>
+          <a href="https://miespe.espe.edu.ec/" target="_blank" rel="noopener"
+            >Ingresar</a
+          >
+        </div>
+
+        <div class="tarjeta">
+          <div class="icono-tarjeta">
+            <i class="fa-solid fa-calendar-days"></i>
+          </div>
+          <h3>Calendario Académico</h3>
+          <p>Revisa fechas de matrículas, exámenes, entregas y vacaciones.</p>
+          <a href="https://www.espe.edu.ec/" target="_blank" rel="noopener"
+            >Ver calendario</a
+          >
+        </div>
+
+        <div class="tarjeta">
+          <div class="icono-tarjeta"><i class="fa-solid fa-book-open"></i></div>
+          <h3>Biblioteca Virtual</h3>
+          <p>Accede a libros digitales, repositorio y bases científicas.</p>
+          <a
+            href="https://biblioteca.espe.edu.ec/"
+            target="_blank"
+            rel="noopener"
+            >Ir a Biblioteca</a
+          >
+        </div>
+
+        <div class="tarjeta">
+          <div class="icono-tarjeta"><i class="fa-solid fa-headset"></i></div>
+          <h3>Soporte Técnico</h3>
+          <p>Ayuda con tu correo institucional y plataformas virtuales.</p>
+          <a href="https://www.espe.edu.ec/" target="_blank" rel="noopener"
+            >Pedir soporte</a
+          >
+        </div>
+      </div>
+
+      <hr class="linea-verde" />
+    </section>
     <script>
+        // control de videos de las 3 sedes
+      const sedes = {
+        sangolqui: {
+          tipo: "MATRIZ",
+          titulo: "SANGOLQUÍ",
+          boton: "Explorar matriz",
+          enlace: "https://www.espe.edu.ec/",
+          videoId: "video-sangolqui",
+        },
+        latacunga: {
+          tipo: "SEDE",
+          titulo: "LATACUNGA",
+          boton: "Explorar sede",
+          enlace: "https://espe-el.espe.edu.ec/",
+          videoId: "video-latacunga",
+        },
+        santodomingo: {
+          tipo: "SEDE",
+          titulo: "SANTO DOMINGO",
+          boton: "Explorar sede",
+          enlace: "https://santodomingo.espe.edu.ec/",
+          videoId: "video-santodomingo",
+        },
+      };
+
+      const botonesSede = document.querySelectorAll(".btn-sede-hero");
+      const todosLosVideos = document.querySelectorAll(".video-fondo");
+      const btnPausaVideo = document.getElementById("btnPausaVideo");
+      const iconoVideo = document.getElementById("iconoVideo");
+      let sedeActual = "sangolqui";
+      let videoPausado = false;
+
+      botonesSede.forEach((boton) => {
+        boton.addEventListener("click", () => {
+          botonesSede.forEach((b) => b.classList.remove("activo"));
+          boton.classList.add("activo");
+
+          sedeActual = boton.dataset.sede;
+          const info = sedes[sedeActual];
+
+          todosLosVideos.forEach((video) => {
+            if (video.id === info.videoId) {
+              video.classList.add("activo");
+              if (!videoPausado) {
+                video.currentTime = 0;
+                video.play().catch(() => {});
+              }
+            } else {
+              video.classList.remove("activo");
+              video.pause();
+            }
+          });
+
+          document.getElementById("portada-tipo").textContent = info.tipo;
+          document.getElementById("portada-titulo").textContent = info.titulo;
+          const btnExplorar = document.getElementById("portada-explorar");
+          btnExplorar.href = info.enlace;
+          btnExplorar.innerHTML =
+            info.boton + ' <i class="fa-solid fa-arrow-right"></i>';
+        });
+      });
+
+      btnPausaVideo.addEventListener("click", () => {
+        const videoActivo = document.getElementById(sedes[sedeActual].videoId);
+        if (videoPausado) {
+          videoPausado = false;
+          videoActivo.play().catch(() => {});
+          iconoVideo.className = "fa-solid fa-pause";
+        } else {
+          videoPausado = true;
+          videoActivo.pause();
+          iconoVideo.className = "fa-solid fa-play";
+        }
+      });
 
     </script>
   </body>

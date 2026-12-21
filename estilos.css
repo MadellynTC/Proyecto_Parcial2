@@ -1,0 +1,467 @@
+.barra-superior {
+  background-color: #006837;
+  color: white;
+  font-size: 12px;
+  padding: 8px 0;
+}
+
+.barra-superior-contenido {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.enlaces-rapidos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.enlaces-rapidos a {
+  color: white;
+  font-weight: 600;
+}
+
+.enlaces-rapidos a:hover {
+  text-decoration: underline;
+}
+
+.boton-postula {
+  background-color: white;
+  color: #006837;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+.boton-postula:hover {
+  background-color: #e6f4ec;
+}
+
+.redes-barra {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  border-left: 1px solid rgba(255, 255, 255, 0.4);
+  padding-left: 14px;
+}
+
+.redes-barra a:hover {
+  color: #ffe082;
+}
+
+.idiomas-barra {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-left: 1px solid rgba(255, 255, 255, 0.4);
+  padding-left: 12px;
+}
+
+.idiomas-barra img {
+  width: 20px;
+  height: 13px;
+  object-fit: cover;
+  border-radius: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.encabezado {
+  background-color: #f2f4f3;
+  border-bottom: 1px solid #dddddd;
+  padding: 12px 0;
+}
+
+.encabezado-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.menu a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222222;
+}
+
+.menu a:hover {
+  color: #006837;
+  text-decoration: underline;
+}
+
+.portada {
+  position: relative;
+  min-height: 460px;
+  background-color: #004c28;
+  border-bottom: 6px solid #006837;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.video-fondo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.video-fondo.activo {
+  opacity: 1;
+  visibility: visible;
+}
+
+.video-recorte-inferior {
+  transform: scale(1.08);
+  transform-origin: center top;
+}
+
+.portada-oscuro {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 30, 15, 0.15) 0%, rgba(0, 30, 15, 0.52) 100%);
+  z-index: 1;
+}
+
+.portada-contenido {
+  position: relative;
+  z-index: 2;
+  padding: 35px 0 38px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tarjeta-portada {
+  background-color: rgba(242, 246, 243, 0.90);
+  padding: 22px 26px;
+  border-radius: 16px;
+  max-width: 390px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+}
+
+.tarjeta-portada span {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.tarjeta-portada h1 {
+  margin: 0 0 16px 0;
+  font-size: 32px;
+  color: #006837;
+  line-height: 1.1;
+}
+
+.botones-portada {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-verde {
+  display: inline-block;
+  background-color: #13a154;
+  color: white;
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-verde:hover {
+  background-color: #004c28;
+}
+
+.btn-borde {
+  display: inline-block;
+  border: 1.5px solid #004c28;
+  color: #004c28;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  background-color: rgba(255, 255, 255, 0.55);
+}
+
+.btn-borde:hover {
+  background-color: #004c28;
+  color: white;
+}
+
+/* Columna derecha de la portada: selector de sede + himno */
+.portada-derecha {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.selector-sedes-hero {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  background-color: rgba(0, 40, 20, 0.78);
+  padding: 6px;
+  border-radius: 30px;
+}
+
+.btn-sede-hero {
+  background-color: transparent;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-sede-hero.activo {
+  background-color: white;
+  color: #004c28;
+}
+
+.btn-sede-hero:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.btn-sede-hero.activo:hover {
+  background-color: white;
+}
+
+.btn-pausa-video {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-pausa-video:hover {
+  background-color: #13a154;
+}
+
+/* CONTROL DEL HIMNO DE LA ESPE (Audio en la portada) */
+.caja-himno {
+  background-color: rgba(0, 76, 40, 0.92);
+  color: white;
+  padding: 12px 16px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  max-width: 350px;
+}
+
+.btn-himno {
+  background-color: #ffffff;
+  color: #006837;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.btn-himno:hover {
+  background-color: #ffe082;
+  color: #111111;
+}
+
+.texto-himno strong {
+  display: block;
+  font-size: 13px;
+}
+
+.texto-himno small {
+  font-size: 11px;
+  color: #d9f2e4;
+}
+
+.buscador-seccion {
+  text-align: center;
+  padding: 45px 0 30px 0;
+}
+
+.buscador-seccion h2 {
+  font-size: 32px;
+  color: #006837;
+  margin: 0 0 6px 0;
+}
+
+.buscador-seccion h2 span {
+  color: #111111;
+}
+
+.subtitulo-verde {
+  color: #006837;
+  font-weight: 700;
+  margin: 0 0 22px 0;
+}
+
+.formulario-busqueda {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  max-width: 880px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.formulario-busqueda select {
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+  min-width: 150px;
+  flex: 1;
+}
+
+.btn-buscar {
+  background-color: #006837;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-buscar:hover {
+  background-color: #004c28;
+}
+
+/* 4 TARJETAS DE ACCESOS RÁPIDOS CON ÍCONOS*/
+.accesos-rapidos {
+  padding: 30px 0 40px 0;
+  text-align: center;
+}
+
+.accesos-rapidos h3.titulo-accesos {
+  color: #006837;
+  font-size: 22px;
+  margin: 0 0 6px 0;
+}
+
+.contenedor-tarjetas {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 22px;
+}
+
+.tarjeta {
+  background-color: #f7fbf8;
+  border: 1px solid #d5e6dc;
+  border-top: 4px solid #006837;
+  border-radius: 10px;
+  width: 245px;
+  padding: 24px 18px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+}
+
+.icono-tarjeta {
+  width: 58px;
+  height: 58px;
+  background-color: #006837;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin: 0 auto 14px auto;
+}
+
+.tarjeta h3 {
+  margin: 0 0 8px 0;
+  font-size: 17px;
+  color: #004c28;
+}
+
+.tarjeta p {
+  font-size: 13px;
+  color: #555555;
+  margin: 0 0 14px 0;
+}
+
+.tarjeta a {
+  display: inline-block;
+  background-color: #006837;
+  color: white;
+  padding: 7px 14px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tarjeta a:hover {
+  background-color: #004c28;
+}
+
+.linea-verde {
+  border: 0;
+  height: 2px;
+  background-color: #006837;
+  max-width: 980px;
+  margin: 20px auto 0 auto;
+}
